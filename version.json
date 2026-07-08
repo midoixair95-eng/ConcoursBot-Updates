@@ -1,11 +1,12 @@
 {
   "version": "2.7",
+  "version_minimale": "2.5",
   "titre": "Nouvelle version disponible",
-  "message": "Une nouvelle version de ConcoursBot Pro est disponible.",
+  "message": "Une nouvelle version est disponible.",
   "nouveautes": [
-    "Préparation du système de mise à jour",
-    "Améliorations de stabilité",
-    "Corrections diverses"
+    "Export PDF amélioré",
+    "Mode sombre optimisé"
   ],
-  "url": "https://github.com/midoixair95-eng/ConcoursBot-Pro"
+  "telechargement": "...",
+  "obligatoire": false
 }
