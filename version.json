@@ -1,0 +1,11 @@
+{
+  "version": "2.7",
+  "titre": "Nouvelle version disponible",
+  "message": "Une nouvelle version de ConcoursBot Pro est disponible.",
+  "nouveautes": [
+    "Préparation du système de mise à jour",
+    "Améliorations de stabilité",
+    "Corrections diverses"
+  ],
+  "url": "https://github.com/midoixair95-eng/ConcoursBot-Pro"
+}
